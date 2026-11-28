@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body
+{
+    height: 100vh;
+    display: flex;
+    justify-items: center;
+    background-color: aqua;
+    align-items: center;
+
+}
+
+.container
+{
+    margin-left: 550px;
+    border-radius: solid;
+    text-align: center;
+    padding: 50px;
+    width: 300px;
+    border-radius: 15px;
+    background-color: white;
+}
+
+h1
+{
+    margin-bottom: 10px;
+}
+
+h2 
+{
+    margin-bottom: 25px;                           
+}
+
+.buttons
+{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+button
+{
+    padding: 20px;
+    height: 10px;
+    width: 10px;
+    text-align: center;
+    color: black;
+    background-color:rgb(124, 124, 158);
+    border-radius: 0%;
+
+}
